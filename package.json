@@ -1,0 +1,22 @@
+{
+  "name": "tramplin-pentest-landing",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o styles.css --minify",
+    "dev": "tailwindcss -i src/input.css -o styles.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/inter-tight": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "@fontsource/onest": "^5.3.2",
+    "@fontsource/unbounded": "^5.3.1",
+    "tailwindcss": "^3.4.19"
+  }
+}
